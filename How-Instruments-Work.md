@@ -7,10 +7,14 @@ Below are all of Terraria's musical instruments.<br>The Axe is the only instrume
 
 ***
 
-### Explanation
-The output pitch of the instrument is relative to the distance from the player to the mouse. The farther from the player, the higher the pitch. A difference of 1/48 of the screen height equals an interval of one semitone. I.E. from C to C# or E to F. The calculation does not switch to screen width when the window is thinner than its height.
+## Explanation
+The output pitch of each instrument is relative to the distance from the player to the mouse. The farther from the player, the higher the pitch. A difference of 1/48 of the screen height equals an interval of one semitone. I.E. from C to C# or E to F.  Each instrument has a range of two full octaves with an extra C. (From C4 to C6, the Bell uses different octaves)
 
-The center of the player is adjusted when mounted so that must be accounted for when playing instruments. There is a slight pause before playing your instrument from when you click, the click position is also attached to the world map and not the screen. Thusly, moving around while playing an instrument will produce off tones.
+### Notes
+* The calculation using screen height does not switch to screen width when the window is thinner than its height.
+* The center of the player is adjusted when mounted so that must be accounted for when playing instruments.
+* There is a slight pause before playing a note from when you click, the click position is also attached to the world map and not the screen. Thusly, moving around while playing an instrument will produce off-pitch notes.
+* The screen offset at the world borders changes the player center onscreen, thus effecting where you need to click to produce the correct note.
 
 ### Terraria's Musical Range
 Terraria's harp starts at middle C (C4) and ends at C6, but for simplicity's sake, Terraria Midi Player treats all instrument ranges as C0 to C2. While playing a midi, any note that is out of range, will be shifted to the nearest octave.
