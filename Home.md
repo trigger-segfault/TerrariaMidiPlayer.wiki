@@ -1,0 +1,28 @@
+## Welcome to the Terraria Midi Player Wiki! ![AppIcon](http://i.imgur.com/a6EWzOg.png)
+
+![Window Preview](http://i.imgur.com/DBoXmF4.png)
+
+A midi player for Terrarian instruments such as the Harp and Bell. Terraria Midi Player works by taking control of the mouse to click on the screen at the right coordinates to produce the correct notes as the midi plays. The program comes with a set of global hotkeys that can be pressed while focused on Terraria to force-stop the song or close Terraria Midi Player. The program will also force focus on Terraria when you start the song to avoid causing problems by clicking in unknown places.
+
+See the following pages for all the information you'll need on Terraria Midi Player.
+
+* **[[Features]]**
+* **[[How Instruments Work]]**
+* **[[FAQ]]**
+* **[[Known Bugs]]**
+* **[[Possible Features]]**
+* **[[Credits]]**
+
+***
+
+## Links
+* **[MidiEditor Homepage](http://midieditor.sourceforge.net/)** <sup>(A useful free tool for editing midis)</sup>
+* **[Terraria Wiki: How Instruments Work](https://terraria.gamepedia.com/Harp)**
+
+### Videos
+* **[Shake It! played on the Harp](https://www.youtube.com/watch?v=NsOI2k8nKbQ)**
+* **[Through the Fire and Flames on the Harp](https://www.youtube.com/watch?v=BAXK9uwE_BI)**
+
+### Other Terrarians Playing the Harp
+* **[Terraria: Magical Harp Tylenol](https://www.youtube.com/watch?v=DU6ys8d88EI)**
+* **[Terraria Harp Songs (Yes, also "We Are Number One but it's played in Terraria" )](https://www.youtube.com/watch?v=L5vqZBh2Amo)**
