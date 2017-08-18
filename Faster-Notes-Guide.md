@@ -1,0 +1,1 @@
+## Faster Notes Guide
