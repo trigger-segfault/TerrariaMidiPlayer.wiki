@@ -10,8 +10,9 @@ See the following pages for all the information you'll need on Terraria Midi Pla
 
 * **[[Features & Tips]]**
 * **[[Instrument Guide]]**
-* **[[Playing Faster Notes]]**
+* **[[Fast Notes Guide]]**
 * **[[Syncing Guide]]**
+* **[[Runtime Requirements]]**
 * **[[FAQ]]**
 * **[[Known Bugs]]**
 * **[[Possible Features]]**
