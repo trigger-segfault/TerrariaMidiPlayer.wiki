@@ -1,4 +1,4 @@
-## How Instruments Work
+## Instrument Guide
 Below are all of Terraria's musical instruments.<br>The Axe is the only instrument where you cannot control which note plays.
 
 -|M.Harp|Harp|Bell|The Axe
