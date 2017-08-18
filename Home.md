@@ -23,6 +23,7 @@ See the following pages for all the information you'll need on Terraria Midi Pla
 ## Links
 * **[MidiEditor Homepage](http://midieditor.sourceforge.net/)** <sup>(A useful free tool for editing midis)</sup>
 * **[Terraria Wiki: How Instruments Work](https://terraria.gamepedia.com/Harp)**
+* **[Terraria Midi Player Image Album](http://imgur.com/a/LtTvj)**
 
 ### Videos
 * **[Shake It! played on the Harp](https://www.youtube.com/watch?v=NsOI2k8nKbQ)**
