@@ -1,4 +1,4 @@
-## How to use Syncing
+## Syncing Guide
 
 ![Synced Windows](http://i.imgur.com/3S3mHPf.png)
 
