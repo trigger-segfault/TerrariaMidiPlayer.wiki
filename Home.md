@@ -10,7 +10,7 @@ See the following pages for all the information you'll need on Terraria Midi Pla
 
 * **[[Features & Tips]]**
 * **[[Instrument Guide]]**
-* **[[Fast Notes Guide]]**
+* **[[Faster Notes Guide]]**
 * **[[Syncing Guide]]**
 * **[[Runtime Requirements]]**
 * **[[FAQ]]**
