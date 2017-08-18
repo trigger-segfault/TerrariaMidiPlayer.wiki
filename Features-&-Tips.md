@@ -1,4 +1,4 @@
-## Features
+## Features & Tips
 
 ### General Features
 * Load up midis into Terraria Midi Player and reproduce them with instruments in Terraria.
