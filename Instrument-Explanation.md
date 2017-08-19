@@ -1,4 +1,4 @@
-## Instrument Explanation
+# **Instrument Explanation**
 Below are all of Terraria's musical instruments.<br>The Axe is the only instrument where you cannot control which note plays.
 
 -|M.Harp|Harp|Bell|The Axe
@@ -16,7 +16,7 @@ The output pitch of each instrument is relative to the distance from the player 
 * There is a slight pause before playing a note from when you click, the click position is also attached to the world map and not the screen. Thusly, moving around while playing an instrument will produce off-pitch notes.
 * The screen offset at the world borders changes the player center onscreen, thus effecting where you need to click to produce the correct note.
 
-### Terraria's Musical Range
+## Terraria's Musical Range
 Terraria's harp starts at middle C (C4) and ends at C6, but for simplicity's sake, Terraria Midi Player treats all instrument ranges as C0 to C2. While playing a midi, any note that is out of range, will be shifted to the nearest octave.
 
 <table><tr>
@@ -56,7 +56,7 @@ The `Octave Offset` setting for each midi track is used to set what real octave 
 
 ***
 
-### Mount Offsets
+## Mount Offsets
 Mount offsets are needed in order to calculate the new center of the player when producing notes. The offsets are listed in 1x1 pixels, not Terraria's 2x2 pixels. Although the offsets may look different than what's listed relative to the player position, the real offset is visible by the position of the Magical Harp when held. Use the `Mounted` and `Mount Selection` settings in order to adjust for your situation. If you have your Terraria Midi Player `Mount Keybind` set to the same keybind as in-game, then it should adjust automatically.
 
 Mount|Off|Mount|Off|Mount|Off|Mount|Off
