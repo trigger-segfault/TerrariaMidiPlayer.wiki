@@ -1,6 +1,8 @@
-## Features & Tips
+# **Features & Tips**
 
-### General Features
+All the features available in Terraria Midi Player and how they work.
+
+## General Features
 
 ![Midi List](http://i.imgur.com/EVjmJVB.png)
 
@@ -19,7 +21,7 @@
 
 ***
 
-### Playback Tab
+## Playback Tab
 
 ![Playback Tab](http://i.imgur.com/heBSQun.png)
 
@@ -32,7 +34,7 @@
 
 ***
 
-### Midi Setup Tab
+## Midi Setup Tab
 
 ![Midi Setup Tab](http://i.imgur.com/XgM6Sii.png)
 
@@ -51,7 +53,7 @@
 
 ***
 
-### Syncing Tab
+## Syncing Tab
 
 ![Sync Client](http://i.imgur.com/ze2fofo.png) ![Sync Host](http://i.imgur.com/dJZVgsG.png)
 
