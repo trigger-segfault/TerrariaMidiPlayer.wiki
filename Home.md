@@ -1,4 +1,4 @@
-## Welcome to the Terraria Midi Player Wiki! ![AppIcon](http://i.imgur.com/a6EWzOg.png)
+# **Welcome to the Terraria Midi Player Wiki!** ![AppIcon](http://i.imgur.com/a6EWzOg.png)
 
 ![Window Preview](http://i.imgur.com/jvG4e3Y.png)
 
