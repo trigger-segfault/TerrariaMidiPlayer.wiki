@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+# **Frequently Asked Questions**
 
 ### Q: Why do my notes sound off?
 
