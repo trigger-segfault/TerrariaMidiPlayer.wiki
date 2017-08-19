@@ -8,3 +8,4 @@ Below are features that may end up coming to Terraria Midi Player some time in t
 * Label tracks in the track list as their names.
 * Keyboard to mouse click feature.
 * Midi reloading.
+* Refactor code. It's a mess right now.
