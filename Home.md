@@ -1,6 +1,6 @@
 ## Welcome to the Terraria Midi Player Wiki! ![AppIcon](http://i.imgur.com/a6EWzOg.png)
 
-![Window Preview](http://i.imgur.com/Yl8JQq6.png)
+![Window Preview](http://i.imgur.com/jvG4e3Y.png)
 
 A midi player for Terrarian instruments such as the Harp and Bell. Terraria Midi Player works by taking control of the mouse to click on the screen at the right coordinates to produce the correct notes as the midi plays. The program comes with a set of global hotkeys that can be pressed while focused on Terraria to force-stop the song or close Terraria Midi Player. The program will also force focus on Terraria when you start the song to avoid causing problems by clicking in unknown places.
 
