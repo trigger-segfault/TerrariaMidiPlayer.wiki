@@ -7,3 +7,4 @@ Below are features that may end up coming to Terraria Midi Player some time in t
 * A bar graph of each note played in a track to see which octave offset is the best.
 * Label tracks in the track list as their names.
 * Keyboard to mouse click feature.
+* Midi reloading.
