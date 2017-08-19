@@ -26,6 +26,7 @@ See the following pages for all the information you'll need on Terraria Midi Pla
 ### Videos
 * **[Shake It! played on the Harp](https://www.youtube.com/watch?v=NsOI2k8nKbQ)**
 * **[Through the Fire and Flames on the Harp](https://www.youtube.com/watch?v=BAXK9uwE_BI)**
+* **[Tal Tal Heights 3-Person Performance](https://www.youtube.com/watch?v=rP4O6BsBEh0)**
 
 ### Other Terrarians Playing the Harp
 * **[Terraria: Magical Harp Tylenol](https://www.youtube.com/watch?v=DU6ys8d88EI)**
