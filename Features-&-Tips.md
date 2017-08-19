@@ -1,11 +1,14 @@
 ## Features & Tips
 
 ### General Features
+
+![Midi List](http://i.imgur.com/EVjmJVB.png)
+
 * Load up midis into Terraria Midi Player and reproduce them with instruments in Terraria.
 * Automatically attempts to fit notes within Terraria's two octaves.
 * All settings are saved upon closing the window.
 * Automatically stays focused on Terraria while playing songs in order to avoid accidental clicks.
-* Global keybinds are supplied in order to start, stop, or pause playback while Terraria Midi Player is controlling the mouse. It's important that you remember what your keybinds are.
+* Global keybinds are supplied in order to start, stop, or pause playback while Terraria Midi Player is controlling the mouse. It's important that you remember what your keybinds are. Keybinds can be changed at any time.
 
 **Default Keybinds:**
 * Force Close: `Numpad +` <sup>(<code>Page Up</code>, when no numpad is present)</sup>
