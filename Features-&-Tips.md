@@ -17,6 +17,9 @@
 ***
 
 ### Playback Tab
+
+![Playback Tab](http://i.imgur.com/heBSQun.png)
+
 * Projectiles: Adjust the angle and range at which you shoot Magical Harp projectiles. You can change the angle by clicking on it and change the range with the mouse wheel while dragging.
 * Use Time: Adjust the use time for your instrument if you've modified it through other means. Remember, the use time and animation speed need to be adjusted.
 * Click Time: How long Terraria Midi Player holds the mouse down in milliseconds when playing a note. A simple click and release will be too fast for Terraria to see so you need to make sure Terraria sees your mouse is clicked for at least a frame. The default 40ms should be more than enough.
@@ -27,6 +30,8 @@
 ***
 
 ### Midi Setup Tab
+
+![Midi Setup Tab](http://i.imgur.com/XgM6Sii.png)
 
 **Tracks:** Here is the list of all the tracks in the midi file that have playable notes in them.
 
@@ -44,4 +49,7 @@
 ***
 
 ### Syncing Tab
-Here you have the ability to connect with multiple people and arrange to play multiple parts of a song together. Syncing is quite complicated so see [[How to use Syncing]] for more details.
+
+![Sync Client](http://i.imgur.com/ze2fofo.png) ![Sync Host](http://i.imgur.com/dJZVgsG.png)
+
+Here you have the ability to connect with multiple people and arrange to play multiple parts of a song together. Syncing is quite complicated so see [[Syncing Guide]] for more details.
