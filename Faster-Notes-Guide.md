@@ -2,6 +2,8 @@
 
 There are 3 main methods for playing faster notes. All involve modification of some sort.
 
+![Note projectiles crowding a small room](http://i.imgur.com/ykyOADZ.png)
+
 ***
 
 ### TerrariaPatcher
