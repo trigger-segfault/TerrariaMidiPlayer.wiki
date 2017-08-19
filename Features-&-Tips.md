@@ -8,7 +8,7 @@
 * Global keybinds are supplied in order to start, stop, or pause playback while Terraria Midi Player is controlling the mouse. It's important that you remember what your keybinds are.
 
 **Default Keybinds:**
-* Force Close: `Escape`
+* Force Close: `Numpad +` <sup>(<code>Page Up</code>, when no numpad is present)</sup>
 * Play Midi: `Numpad 0` <sup>(<code>Delete</code>, when no numpad is present)</sup>
 * Pause Midi: `Numpad 1` <sup>(<code>End</code>, when no numpad is present)</sup>
 * Stop Midi: `Numpad 2` <sup>(<code>Page Down</code>, when no numpad is present)</sup>
