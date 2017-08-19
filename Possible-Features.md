@@ -1,4 +1,4 @@
-## Possible Features
+# **Possible Features**
 
 Below are features that may end up coming to Terraria Midi Player some time in the future.
 
