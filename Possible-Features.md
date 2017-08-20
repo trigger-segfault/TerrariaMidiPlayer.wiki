@@ -9,3 +9,4 @@ Below are features that may end up coming to Terraria Midi Player some time in t
 * Keyboard to mouse click feature.
 * Midi reloading.
 * Refactor code. It's a mess right now.
+* Hotbar selection based on channel or note, allowing for more versatile percussion and or single-person performances.
