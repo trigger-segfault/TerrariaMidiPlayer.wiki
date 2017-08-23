@@ -6,11 +6,21 @@ There are 3 main methods for playing faster notes. All involve modification of s
 
 ***
 
+## Terraria Item Modification Patcher
+
+This is a modification of the original TerrariaPatcher I'm working on that allows for the ability to modify any of the useful values contained by the item class. I will include a preset for instrument speeds once the program is available.
+
+**Pros:** Easy to use | Good results | Vanilla or Modded
+
+**Cons:** Requires XML | Not released yet
+
+***
+
 ## TerrariaPatcher
 
 TerrariaPatcher is a program that modifies your Terraria executable in order add a variety of quality of life features and cheats. TerrariaPatcher comes with a selection of plugins that you can enable. The plugin needed to decrease use time is *ItemConfig*. With this you can modify a config file to change settings for items in the game. This may seem like a good method but based on experience, this plugin causes horrible lag that makes the game unplayable, let alone in a state to play midis.
 
-**Pros:** Vanilla
+**Pros:** Vanilla or Modded
 
 **Cons:** Unplayable amounts of lag | Requires looking up IDs
 
