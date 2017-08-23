@@ -10,7 +10,7 @@ There are 3 main methods for playing faster notes. All involve modification of s
 
 This is a modification of the original TerrariaPatcher I'm working on that allows for the ability to modify any of the useful values contained by the item class. I will include a preset for instrument speeds once the program is available.
 
-**Pros:** Easy to use | Good results | Vanilla or Modded
+**Pros:** Easy to use | Good results | Vanilla or Modded | *Should* work with TerrariaPatcher
 
 **Cons:** Requires XML | Not released yet
 
