@@ -12,3 +12,4 @@ Below are all the resources used to create Terraria Midi Player.
 * [MouseKeyHook](https://github.com/gmamaladze/globalmousekeyhook) used to handle global key events while Terraria Midi Player does not have focus.
 * [Extended WPF Toolkit](https://github.com/xceedsoftware/wpftoolkit) used for numeric spinner controls.
 * [CodeProject: C# TCP Server](https://www.codeproject.com/Articles/488668/Csharp-TCP-Server) modified and used to run the song syncing server and client.
+* [Text Player](https://github.com/Enichan/textplayer) modified and used to read ABC notation files.
