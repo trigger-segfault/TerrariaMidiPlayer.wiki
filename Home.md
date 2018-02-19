@@ -10,7 +10,7 @@ A midi player for Terrarian instruments such as the Harp and Bell. Terraria Midi
 
 See the following pages for all the information you'll need on Terraria Midi Player.
 
-* **[[Features & Tips]]**
+* **[[Features and Tips]]**
 * **[[Instrument Explanation]]**
 * **[[Faster Notes Guide]]**
 * **[[Syncing Guide]]**
